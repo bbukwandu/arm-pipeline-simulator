@@ -22,12 +22,12 @@ FADD, FSUB, FMUL, CBZ, CBNZ, B, HLT
 ## Usage
 
 ```bash
-python simulator.py <instruction_file> <data_file>
+python3 simulator.py <instruction_file> <data_file> <output_file>
 ```
 
 **Example:**
 ```bash
-python simulator.py inst data
+python3 simulator.py inst.txt data.txt output.txt
 ```
 
 ## Example Output
